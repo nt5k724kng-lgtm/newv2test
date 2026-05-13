@@ -1,0 +1,25 @@
+{
+  "session": {
+    "orders_seen": 0,
+    "offered": 0,
+    "skipped": 86,
+    "offer_failed": 0,
+    "revenue": 0.0,
+    "started_at": "2026-05-13T21:00:28.663531",
+    "orders_seen_total": 105
+  },
+  "daily": {
+    "2026-05-13": {
+      "orders_seen": 0,
+      "offered": 0,
+      "skipped": 86,
+      "revenue": 0.0
+    }
+  },
+  "all_time": {
+    "orders_seen": 0,
+    "offered": 0,
+    "skipped": 86,
+    "revenue": 0.0
+  }
+}
